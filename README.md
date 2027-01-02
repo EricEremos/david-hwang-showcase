@@ -2,9 +2,9 @@
 
 ![A strip of three performance views shows David Hwang’s drums in black and white and a stage lit in blue.](https://raw.githubusercontent.com/EricEremos/EricEremos/main/work/david-hwang/cover.jpg)
 
-I built a film diary for drummer David Hwang. He can reorder clips, photos and notes and choose the cover for each story independently. That way the photo that works best on the index doesn’t have to open the story.
+The photograph that makes you open a story might belong halfway through it. In the film diary I built for drummer David Hwang, he can pick a cover for the index without moving that photo to the top of the piece.
 
-The editor lets David preview the same piece on a phone and a desktop before publishing it.
+David can rearrange clips, photos and notes, then preview the story on a phone and a desktop before he publishes it.
 
 ---
 
